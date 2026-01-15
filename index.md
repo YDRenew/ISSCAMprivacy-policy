@@ -13,16 +13,17 @@ Is This a Scam? ("we," "our," or "the App") is committed to protecting your priv
 
 We want to be unequivocally clear: **Is This a Scam? does not require an account and does not collect, store, or transmit any of your personal data.** Specifically:
 
-*   **Scanned Content**: The text you enter for analysis (e.g., messages, emails) is **processed entirely locally on your device**. This content is **never** sent to our servers or any third-party servers.
-*   **Device Information**: We do not collect device identifiers, model, OS version, or similar data for identification.
-*   **Location Data**: We do not collect your geographical location.
-*   **Usage Analytics**: We do not track your specific actions within the App.
+* **Scanned Content**: The text you enter for analysis (e.g., messages, emails) is **processed entirely locally on your device**. This content is **never** sent to our servers or any third-party servers.
+* **Device Information**: We do not collect device identifiers, model, OS version, or similar data for identification.
+* **Location Data**: We do not collect your geographical location.
+* **Usage Analytics**: We do not track your specific actions within the App.
 
 ## 2. Local Storage on Your Device
 
 To provide core functionality, the following information is stored locally *only on your device*:
-*   **Scan History**: The records you choose to save (original text and result) are stored encrypted on your device for your future review. You can delete this history at any time within the App.
-*   **App Preferences**: Settings like theme selection are stored locally to improve your experience.
+
+* **Scan History**: The records you choose to save (original text and result) are stored encrypted on your device for your future review. You can delete this history at any time within the App.
+* **App Preferences**: Settings like theme selection are stored locally to improve your experience.
 
 ## 3. Third-Party Services & Data Sharing
 
@@ -41,4 +42,5 @@ We may update this policy occasionally. We will post the updated version on this
 ## 6. Contact Us
 
 If you have any questions about this Privacy Policy, you can contact us at:
-*   Email: `support@scamshield.app`
+
+* Email: `support@scamshield.app`
